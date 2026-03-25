@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Chatbot IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+  <div class="chat-header">
+    🤖 Chatbot IA
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <div id="chat-box" class="chat-box"></div>
+
+  <div id="typing" class="typing">Digitando...</div>
+
+  <div class="chat-input">
+    <input type="text" id="message" placeholder="Digite sua mensagem...">
+    <button onclick="sendMessage()">Enviar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
